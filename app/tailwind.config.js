@@ -1,0 +1,78 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "on-secondary-fixed-variant": "#003ea6",
+        "surface-container-low": "#f5f3f3",
+        "inverse-primary": "#a4c9ff",
+        "on-background": "#1b1c1c",
+        "tertiary-fixed-dim": "#bfc8cc",
+        "secondary-container": "#0063fd",
+        "background": "#fbf9f9",
+        "tertiary-container": "#40494c",
+        "surface": "#fbf9f9",
+        "on-error": "#ffffff",
+        "surface-dim": "#dbdad9",
+        "secondary-fixed": "#dbe1ff",
+        "on-tertiary-container": "#afb8bb",
+        "surface-container-high": "#e9e8e7",
+        "on-secondary": "#ffffff",
+        "surface-variant": "#e3e2e2",
+        "on-tertiary-fixed-variant": "#3f484b",
+        "surface-container-highest": "#e3e2e2",
+        "primary-fixed": "#d4e3ff",
+        "surface-container-lowest": "#ffffff",
+        "surface-tint": "#2a609d",
+        "on-secondary-fixed": "#00174a",
+        "on-primary-fixed-variant": "#004883",
+        "tertiary-fixed": "#dbe4e8",
+        "on-tertiary-fixed": "#141d20",
+        "on-error-container": "#93000a",
+        "on-primary": "#ffffff",
+        "error": "#ba1a1a",
+        "on-primary-container": "#88b8fb",
+        "primary-fixed-dim": "#a4c9ff",
+        "secondary": "#004dc9",
+        "surface-bright": "#fbf9f9",
+        "on-surface": "#1b1c1c",
+        "outline-variant": "#c2c6d1",
+        "on-surface-variant": "#424750",
+        "tertiary": "#2a3336",
+        "surface-container": "#efeded",
+        "outline": "#727781",
+        "on-secondary-container": "#f3f3ff",
+        "primary-container": "#004884",
+        "inverse-surface": "#303031",
+        "on-primary-fixed": "#001c39",
+        "secondary-fixed-dim": "#b3c5ff",
+        "on-tertiary": "#ffffff",
+        "primary": "#00315e",
+        "inverse-on-surface": "#f2f0f0",
+        "error-container": "#ffdad6"
+      },
+      borderRadius: {
+        "DEFAULT": "0.125rem",
+        "lg": "0.25rem",
+        "xl": "0.5rem",
+        "full": "0.75rem"
+      },
+      spacing: {
+        "unit": "8px",
+        "container-max": "1440px",
+        "gutter": "24px",
+        "sidebar-width": "280px",
+        "margin-mobile": "16px",
+        "margin-desktop": "40px"
+      },
+      fontFamily: {
+        "public-sans": ["Public Sans", "sans-serif"],
+      }
+    },
+  },
+  plugins: [],
+}

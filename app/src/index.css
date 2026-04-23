@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+
+
+:root {
+  font-family: 'Public Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: theme('colors.background');
+  color: theme('colors.on-background');
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom styles from Stitch if any */
+.font-h1 { @apply text-[40px] leading-[48px] font-bold -tracking-[0.02em]; }
+.font-h2 { @apply text-[32px] leading-[40px] font-bold -tracking-[0.01em]; }
+.font-h3 { @apply text-[24px] leading-[32px] font-semibold; }
+.font-body-lg { @apply text-[18px] leading-[28px] font-normal; }
+.font-body-md { @apply text-[16px] leading-[24px] font-normal; }
+.font-label-md { @apply text-[14px] leading-[20px] font-semibold; }
+.font-label-sm { @apply text-[12px] leading-[16px] font-medium; }
+.font-data-tabular { @apply text-[14px] leading-[20px] font-normal; }
